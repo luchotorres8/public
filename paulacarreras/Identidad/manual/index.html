@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual Paula Carreras</title>
+<meta name="claude:search" content="Manual de marca provisorio para una marca personal de acompañamiento y desarrollo personal: logotipo, paleta crema, tinta y arcilla, tipografías serif y sans, motivos gráficos, plantillas de portada de reel, carrusel, historia y subtítulos, y guía de voz. Página tipo guía de estilo o brand book, cálida y sobria.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&family=Albert+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion-quiet: a brand book for a calm, precise personal brand (her identity, provisional)
+   IDEA   a working notebook in morning light: warm paper, dark ink, one clay mark that points at what matters
+   PICTURE the brand applied: a reel cover, a carousel and a story laid side by side like printed proofs
+   COLOUR Crema #F6E7D8 ground, Tinta #14263A, Arcilla #C5663E as the single accent; night = Tinta ground
+   TYPE   Source Serif 4 + Albert Sans (her own direction)
+   LAYOUT logo + idea across the top, proofs full width beneath; sections each pair rules with a live sample; stacks under 600px */
+:root{color-scheme:light dark;--crema:#F6E7D8;--papel:#FBF4EC;--durazno:#EFD5BF;--tinta:#14263A;--arcilla:#C5663E;--arcT:#A44E2B;--arcC:#E08A62;--salvia:#7E8571;
+--bg:light-dark(#F6E7D8,#101e2e);--ink:light-dark(#14263A,#F6E7D8);--soft:light-dark(#4d5866,#c9bcae);--line:light-dark(#e2cdb9,#2a3b50);--panel:light-dark(#FBF4EC,#17293d);--acc:light-dark(#A44E2B,#E08A62)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3,.serif{font-family:"Source Serif 4",Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,4.6vw,52px)}
+h2{font-size:clamp(28px,3.2vw,38px);margin-bottom:10px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 12px}
+.band{padding-block:clamp(30px,4.5vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.alt{background:var(--panel)}
+.lede{margin-top:12px;font-size:18.5px;color:var(--soft);max-width:60ch}
+.note{font-size:14px;color:var(--soft)}
+.prov{display:inline-block;font-size:14px;font-weight:600;border:1.5px solid var(--acc);color:var(--acc);border-radius:20px;padding:2px 12px;margin-bottom:18px}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.logo{color:var(--ink)}
+.logo svg{width:100%;max-width:560px;height:auto}
+.proofs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px;align-items:end}
+.proof{border-radius:10px;overflow:hidden;box-shadow:0 1px 0 rgba(20,38,58,.08),0 10px 30px -18px rgba(20,38,58,.45);container-type:inline-size;position:relative}
+.proof figcaption{font-size:13.5px;color:var(--soft);margin-top:8px}
+.v{aspect-ratio:9/16}.c{aspect-ratio:4/5}
+.cover{background:var(--crema);color:var(--tinta);height:100%;padding:9cqw 8cqw 0;display:flex;flex-direction:column}
+.lab{font:600 4.2cqw/1.2 "Albert Sans",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.65}
+.cover .t{font:500 11.5cqw/1.06 "Source Serif 4",Georgia,serif;letter-spacing:-.01em;margin:5cqw 0}
+.a{color:var(--arcilla)}
+.cover .ph{margin:auto -8cqw 0;height:52%;background:center 30%/cover}
+.st{fill:var(--arcilla)}
+.ic{width:9cqw;height:9cqw}
+.slide{height:100%;padding:9cqw;display:flex;flex-direction:column;background:var(--crema);color:var(--tinta);position:relative}
+.slide .t{font:400 10cqw/1.08 "Source Serif 4",Georgia,serif}
+.slide p{font-size:5.4cqw;line-height:1.45;margin:0}
+.thread{position:absolute;left:5cqw;top:22cqw;width:2px;height:38cqw;background:var(--arcilla)}
+.thread::after{content:"";position:absolute;left:-3px;bottom:-4px;width:8px;height:8px;border-radius:50%;background:var(--arcilla)}
+.sign{margin-top:auto;text-align:center;font:600 3.6cqw "Albert Sans",system-ui,sans-serif;letter-spacing:.06em}
+.dark{background:var(--tinta);color:var(--crema)}
+.dark .a{color:var(--arcC)}
+.key{display:inline-block;border:2px solid var(--arcC);border-radius:999px;padding:1.5cqw 5cqw;font:700 6cqw "Albert Sans",system-ui,sans-serif;margin-top:6cqw;letter-spacing:.08em}
+.subs{position:relative;height:100%;background:center top/cover}
+.subs span{position:absolute;left:6%;right:6%;bottom:24%;text-align:center;color:#fff;font:700 8.6cqw/1.15 "Albert Sans",system-ui,sans-serif;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+.subs span b{color:var(--arcC)}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:14px}
+.chip{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.chip i{display:block;height:92px}
+.chip div{padding:10px 12px;font-size:14px;line-height:1.4}
+.chip b{display:block;font-size:16px}
+.chip code{font-size:13.5px;color:var(--soft)}
+.ratio{display:flex;height:18px;border-radius:9px;overflow:hidden;margin:22px 0 6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.spec{border-top:1px solid var(--line);padding:14px 0}
+.spec .big{font-size:clamp(40px,5.5vw,64px);line-height:1.05}
+.spec small{display:block;font-size:13.5px;color:var(--soft);margin-top:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--soft);font-size:14px}
+td:last-child{white-space:nowrap}
+.motifs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.motif{background:var(--crema);color:var(--tinta);border-radius:12px;aspect-ratio:1;position:relative;overflow:hidden;border:1px solid var(--line)}
+.motif svg{position:absolute;inset:0;width:100%;height:100%}
+.mcap{font-size:14.5px;margin-top:8px}
+.mcap b{display:block}
+.voice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.do,.dont{border-radius:12px;padding:18px 20px;border:1px solid var(--line);background:var(--panel)}
+.do h3{color:var(--acc)}
+.do q{display:block;font:italic 400 20px/1.35 "Source Serif 4",Georgia,serif;margin-bottom:10px;quotes:"«" "»"}
+.dont ul,.do ul{margin:0;padding-left:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:14.5px}
+.tags.no span{text-decoration:line-through;color:var(--soft)}
+.foot{background:var(--tinta);color:#d9ccbd;font-size:14.5px}
+.foot b{color:var(--crema)}
+@media(max-width:900px){.proofs{grid-template-columns:repeat(2,minmax(0,1fr))}.motifs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.head,.two,.voice{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:8px 6px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="star" viewBox="10 10 60 60"><path d="M40.00,10.00 L40.86,37.92 L48.91,31.09 L42.08,39.14 L70.00,40.00 L42.08,40.86 L48.91,48.91 L40.86,42.08 L40.00,70.00 L39.14,42.08 L31.09,48.91 L37.92,40.86 L10.00,40.00 L37.92,39.14 L31.09,31.09 L39.14,37.92Z"/></symbol></svg>
+
+<header class="band">
+<div class="in">
+  <span class="prov">Provisorio v0.1 · sin validar con Paula · 7/12/2026</span>
+  <div class="head">
+    <div class="logo">
+      <svg viewBox="0 0 720 210" role="img" aria-label="Logotipo Paula Carreras, Lealtades invisibles">
+        <use href="#star" x="10" y="10" width="60" height="60" fill="var(--acc)"/>
+        <text x="60" y="122" font-family="'Source Serif 4',Georgia,serif" font-weight="500" font-size="104" letter-spacing="-1" fill="currentColor">Paula Carreras</text>
+        <line x1="64" x2="118" y1="162" y2="162" stroke="var(--acc)" stroke-width="2.5"/><circle cx="121" cy="162" r="4" fill="var(--acc)"/>
+        <text x="140" y="171" font-family="'Albert Sans',Arial,sans-serif" font-weight="600" font-size="26" letter-spacing="4.5" fill="currentColor">LEALTADES INVISIBLES</text>
+      </svg>
+    </div>
+    <div>
+      <h1>Un cuaderno de trabajo a la luz de la mañana</h1>
+      <p class="lede">Papel cálido, tinta oscura y una sola marca naranja que señala lo importante. Sale de su carrusel del 10 de septiembre, la pieza más clara de la cuenta. Nada místico: claridad, calma y precisión.</p>
+    </div>
+  </div>
+
+  <div class="proofs">
+    <figure style="margin:0"><div class="proof v"><div class="cover">
+      <svg class="ic st"><use href="#star"/></svg>
+      <div class="lab" style="margin-top:4cqw">Lealtades invisibles</div>
+      <div class="t">Si ganar más te da culpa, no es humildad: es <span class="a">lealtad</span>.</div>
+      <div class="ph" style="background-image:url(img/cover-paula.jpg)"></div>
+    </div></div><figcaption>Portada de reel · 1080×1920</figcaption></figure>
+
+    <figure style="margin:0"><div class="proof c"><div class="slide">
+      <div class="thread"></div>
+      <div class="lab" style="padding-left:4cqw">Autosabotaje</div>
+      <div class="t" style="margin:7cqw 0 6cqw;padding-left:4cqw">Sabés lo que <span class="a">querés</span>. ¿Qué estás construyendo?</div>
+      <p style="padding-left:4cqw">A veces el problema no está en lo que querés, sino en <b>cómo estás participando</b>.</p>
+      <div class="sign">Paula Carreras</div>
+    </div></div><figcaption>Carrusel, slide 1 · 1080×1350</figcaption></figure>
+
+    <figure style="margin:0"><div class="proof v"><div class="slide dark" style="justify-content:center;text-align:center">
+      <svg class="ic st" style="margin:0 auto 8cqw;width:12cqw;height:12cqw;fill:var(--arcC)"><use href="#star"/></svg>
+      <div class="t" style="font-size:11cqw">¿A qué le estás siendo <span class="a">leal</span>?</div>
+      <p style="margin-top:6cqw;opacity:.85">Hacé el test gratis. Escribime la palabra:</p>
+      <div><span class="key">LEAL</span></div>
+      <div class="sign" style="margin-top:auto">Paula Carreras</div>
+    </div></div><figcaption>Historia de invitación · fondo Tinta</figcaption></figure>
+
+    <figure style="margin:0"><div class="proof v"><div class="subs" style="background-image:url(img/subs-paula.jpg)"><span>procrastinás haciendo algo <b>productivo</b></span></div></div><figcaption>Subtítulos · Albert Sans 700</figcaption></figure>
+  </div>
+  <p class="note" style="margin-top:14px">Textos de las muestras escritos como ejemplo a partir de sus temas; las fotos son cuadros de sus reels.</p>
+</div>
+</header>
+
+<section class="band alt">
+<div class="in">
+  <h2>Colores</h2>
+  <p class="lede">Crema, Tinta y Arcilla están medidos de su carrusel. Una sola palabra en Arcilla por título: si todo es naranja, nada es importante.</p>
+  <div class="sw">
+    <div class="chip"><i style="background:#F6E7D8"></i><div><b>Crema</b><code>#F6E7D8</code><br>Fondo principal</div></div>
+    <div class="chip"><i style="background:#FBF4EC"></i><div><b>Papel</b><code>#FBF4EC</code><br>Fondo alternativo, paneles</div></div>
+    <div class="chip"><i style="background:#EFD5BF"></i><div><b>Durazno</b><code>#EFD5BF</code><br>Cajas de cita, subtítulos</div></div>
+    <div class="chip"><i style="background:#14263A"></i><div><b>Tinta</b><code>#14263A</code><br>Títulos, texto, fondo de CTA</div></div>
+    <div class="chip"><i style="background:#C5663E"></i><div><b>Arcilla</b><code>#C5663E</code><br>El único acento</div></div>
+    <div class="chip"><i style="background:#A44E2B"></i><div><b>Arcilla texto</b><code>#A44E2B</code><br>Acento chico sobre claro</div></div>
+    <div class="chip"><i style="background:#7E8571"></i><div><b>Salvia</b><code>#7E8571</code><br>Solo ambiente, nunca texto</div></div>
+  </div>
+  <div class="ratio" aria-label="Proporción de uso"><i style="flex:70;background:#F6E7D8;border:1px solid var(--line)"></i><i style="flex:25;background:#14263A"></i><i style="flex:5;background:#C5663E"></i></div>
+  <p class="note">Proporción: 70 % Crema y Papel · 25 % Tinta · 5 % Arcilla. Sin degradados, acuarelas, rosa ni lila. Contraste: Tinta sobre Crema 12,7 : 1; Arcilla texto sobre Crema 4,7 : 1; Arcilla solo en tamaños grandes (3,2 : 1).</p>
+</div>
+</section>
+
+<section class="band">
+<div class="in two">
+  <div>
+    <h2>Tipografía</h2>
+    <p class="lede">Source Serif 4 para títulos, Albert Sans para todo lo demás. La serif es la más parecida a la de su carrusel entre diez comparadas; hay que confirmar con Paula qué fuente usó en Canva.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Uso</th><th>Fuente</th><th>Tamaño en 1080 px</th></tr></thead>
+      <tbody>
+        <tr><td>Título de portada</td><td>Source Serif 4 · 500</td><td>96–120 px</td></tr>
+        <tr><td>Título de slide</td><td>Source Serif 4 · 400</td><td>64–80 px</td></tr>
+        <tr><td>Texto de slide</td><td>Albert Sans · 400</td><td>38–44 px</td></tr>
+        <tr><td>Etiqueta</td><td>Albert Sans · 600, mayúsculas</td><td>24–26 px</td></tr>
+        <tr><td>Subtítulos de reel</td><td>Albert Sans · 700</td><td>54–62 px</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <div>
+    <div class="spec"><div class="serif big">Si el resultado se repite, el guion también.</div><small>Source Serif 4 · 500 · títulos</small></div>
+    <div class="spec"><div class="serif" style="font-style:italic;font-size:26px;line-height:1.3">«No para juzgarte. Para observar.»</div><small>Source Serif 4 · itálica 400 · citas</small></div>
+    <div class="spec"><p style="font-size:19px;margin:0">A veces el problema no está en lo que querés, sino en <b>cómo estás participando</b> de su construcción.</p><small>Albert Sans 400 con negrita 700 · texto</small></div>
+    <div class="spec"><div style="font-weight:600;letter-spacing:.12em;font-size:15px">LABORATORIO DE CONSCIENCIA</div><small>Albert Sans 600 · etiquetas</small></div>
+  </div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="in">
+  <h2>Motivos</h2>
+  <p class="lede">Cuatro recursos, usados de a uno o dos por pieza. Ninguno se convierte en patrón ni va detrás de texto chico.</p>
+  <div class="motifs">
+    <div><div class="motif"><svg viewBox="0 0 100 100"><use href="#star" x="30" y="30" width="40" height="40" fill="#C5663E"/></svg></div><div class="mcap"><b>La estrella</b>Ocho puntas, cuatro largas. Viene de su carrusel.</div></div>
+    <div><div class="motif"><svg viewBox="0 0 100 100"><line x1="50" y1="14" x2="50" y2="78" stroke="#C5663E" stroke-width="1.4"/><circle cx="50" cy="80" r="2.6" fill="#C5663E"/></svg></div><div class="mcap"><b>El hilo</b>La lealtad que tira. Separa o une dos ideas.</div></div>
+    <div><div class="motif"><svg viewBox="0 0 100 100"><g fill="none" stroke="#C5663E" stroke-opacity=".35" stroke-width=".8"><circle cx="88" cy="62" r="18"/><circle cx="88" cy="62" r="32"/><circle cx="88" cy="62" r="46" stroke-dasharray="1 2"/><line x1="40" y1="62" x2="100" y2="62"/></g></svg></div><div class="mcap"><b>La brújula</b>Circunferencias finas cortadas por el borde. Solo en portadas.</div></div>
+    <div><div class="motif" style="background:linear-gradient(120deg,#FBF4EC 0 40%,#F6E7D8 40%)"><svg viewBox="0 0 100 100"><g fill="#7E8571" fill-opacity=".22"><ellipse cx="10" cy="40" rx="14" ry="5" transform="rotate(-30 10 40)"/><ellipse cx="14" cy="58" rx="16" ry="5" transform="rotate(-20 14 58)"/><ellipse cx="8" cy="76" rx="15" ry="5" transform="rotate(-35 8 76)"/></g></svg></div><div class="mcap"><b>Luz de ventana</b>Sombra de hojas en Salvia muy suave. Opcional.</div></div>
+  </div>
+</div>
+</section>
+
+<section class="band">
+<div class="in">
+  <h2>Voz</h2>
+  <p class="lede">Español rioplatense, de vos. Frases cortas con un giro al final. Pregunta, no sermón.</p>
+  <div class="voice">
+    <div class="do"><h3>Así suena</h3>
+      <q>No todo lo que te frena es inseguridad. A veces es lealtad.</q>
+      <q>El dinero nunca es solo dinero.</q>
+      <div class="tags"><span>lealtad</span><span>guion</span><span>decisión</span><span>construir</span><span>participar</span><span>versión</span><span>sostener</span></div>
+    </div>
+    <div class="dont"><h3>Así no</h3>
+      <ul><li>Emojis en placas o portadas (en el texto del post, uno como mucho).</li><li>«Terapia» o «tratamiento» si no corresponde a su formación.</li><li>Casos de consultantes sin anonimizar o sin permiso.</li><li>Exclamaciones y tono motivacional.</li></ul>
+      <div class="tags no"><span>energía</span><span>vibración</span><span>cósmico</span><span>universo</span><span>manifestar</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="in two">
+  <div>
+    <h2>Fotografía y video</h2>
+    <ul><li>Ella a cámara es el formato principal. El micrófono a la vista está bien: ya es parte de su imagen.</li><li>Luz de ventana de frente o de costado, fondo claro y ordenado.</li><li>Ropa lisa en tierra, crema, azul oscuro o negro.</li><li>Color natural y cálido; sin blanco y negro ni filtros fuertes.</li><li>Cabeza en el tercio superior, subtítulos en el inferior.</li></ul>
+  </div>
+  <div>
+    <h2>Lo que se retira</h2>
+    <ul><li>Los nombres Somos Expansión Cósmica, MagicaMente Intuitiva / Consciente, Potencia Consciente y Acompañamiento Holístico.</li><li>El logo de las dos mujeres (ojo y cerebro).</li><li>Acuarela pastel, lila, rosa y firma manuscrita.</li><li>Animaciones con IA que la sacan de cuadro.</li></ul>
+    <p class="note">Si conserva MagicaMente, va como nombre del espacio y siempre debajo de su nombre: «MagicaMente · Laboratorio de consciencia».</p>
+  </div>
+</div>
+</section>
+
+<footer class="band foot">
+<div class="in"><p><b>Pendiente para el manual definitivo:</b> nombre final y si sigue MagicaMente, la fuente real de su Canva, logotipo en curvas, fotos de retrato nuevas con esta luz y validar paleta y voz con Paula.</p></div>
+</footer>
+</body>
+</html>

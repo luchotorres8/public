@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta de trabajo · Paula Carreras</title>
+<meta name="claude:search" content="Propuesta comercial formal de gestión de marca personal en Instagram para una acompañante en lealtades invisibles: objetivos a 6 meses y a 1 año, plan semana a semana, escalera de precios, embudo de consultantes, escenarios de facturación con gráfico y calculadora de retorno de una inversión mensual de 500 dólares, qué incluye el servicio y condiciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&family=Albert+Sans:wght@400;600;700&display=swap">
+<style>
+/* Identidad provisoria de Paula (Identidad/DESIGN.md v0.1). Crema/Papel, Tinta, Arcilla como único acento
+   (una palabra por título), estrella de 8 puntas e hilo. Documento comercial: conclusión arriba,
+   objetivos, plan por semanas, precios, números con gráfico y calculadora, condiciones. */
+:root{
+  --crema:#F6E7D8;--papel:#FBF4EC;--durazno:#EFD5BF;--tinta:#14263A;--tinta2:#4A586A;
+  --arcilla:#C5663E;--arcillat:#A44E2B;--arcillac:#E08A62;--salvia:#7E8571;--linea:#E3CDB8;--verde:#4F7A4A;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Albert Sans","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--crema);color:var(--tinta);font:17px/1.6 var(--sans);overflow-x:clip}
+img,svg{display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(18px,4vw)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6.6vw,76px)}
+h2{font-size:clamp(30px,4.2vw,44px);margin-bottom:14px}
+h3{font-size:22px;margin-bottom:6px}
+.a{color:var(--arcilla)}
+p{margin:0 0 12px}
+ul{margin:0;padding-left:20px}li{margin-bottom:6px}
+.eyebrow{font:600 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--tinta2);display:block;margin-bottom:12px}
+.lead{color:var(--tinta2);max-width:64ch;font-size:19px}
+.star{width:22px;height:22px;flex:none}
+.hilo{display:flex;align-items:center;width:80px;margin:14px 0}
+.hilo i{flex:1;height:2px;background:var(--arcilla)}.hilo b{width:8px;height:8px;border-radius:50%;background:var(--arcilla)}
+section{padding-block:clamp(40px,6vw,72px);border-top:1px solid var(--linea)}
+:focus-visible{outline:2px solid var(--arcilla);outline-offset:3px}
+
+/* HERO */
+.hero{padding-block:clamp(40px,6vw,80px) 40px;border:0}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.key{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:18px 20px}
+.key b{display:block;font:500 clamp(30px,4vw,42px)/1 var(--serif);margin-bottom:6px}
+.key span{color:var(--tinta2);font-size:15.5px}
+.key.dark{background:var(--tinta);color:var(--crema);border-color:var(--tinta)}
+.key.dark b{color:var(--arcillac)}.key.dark span{color:#c9cfd8}
+
+/* OBJETIVOS */
+.tablewrap{overflow-x:auto;border:1px solid var(--linea);border-radius:14px;background:var(--papel)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--linea);vertical-align:top}
+th{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--tinta2);background:var(--durazno)}
+td:first-child{font-weight:600}
+td.hoy{color:var(--tinta2)}
+td.m6{background:color-mix(in srgb,var(--arcilla) 7%,transparent)}
+.goals{min-width:640px}
+.note{font-size:14px;color:var(--tinta2)}
+
+/* EMBUDO */
+.funnel{display:grid;gap:8px;margin-top:20px}
+.fstep{display:grid;grid-template-columns:minmax(0,1fr) 15em;gap:16px;align-items:center}
+.fbar{height:44px;border-radius:8px;background:var(--tinta);color:var(--crema);display:flex;align-items:center;padding:0 14px;font:500 20px var(--serif);white-space:nowrap;justify-self:start;min-width:max-content}
+.fbar.last{background:var(--arcilla);color:#fff}
+.fstep p{margin:0;font-size:15px;color:var(--tinta2);line-height:1.35}
+.fstep p b{color:var(--tinta)}
+
+/* PLAN */
+.stage{margin-top:34px}
+.stage-h{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:2px solid var(--tinta);padding-bottom:8px;margin-bottom:6px}
+.stage-h h3{font-size:clamp(24px,3vw,30px);margin:0}
+.stage-h span{font:600 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--arcillat)}
+.stage>p{color:var(--tinta2);margin:8px 0 6px}
+.week{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1fr) minmax(0,.9fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--linea);font-size:15.5px}
+.week .w{font:500 26px/1 var(--serif)}
+.week .w small{display:block;font:600 12px var(--sans);color:var(--tinta2);letter-spacing:.06em;margin-top:6px}
+.week h4{font:600 11.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--tinta2);margin:0 0 4px}
+.week .res{background:var(--papel);border-radius:10px;padding:10px 12px}
+.week .res h4{color:var(--arcillat)}
+.week ul{padding-left:16px}.week li{margin-bottom:3px}
+.months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}
+.mcard{background:var(--papel);border:1px solid var(--linea);border-radius:12px;padding:16px 18px;font-size:15.5px}
+.mcard b.m{display:block;font:500 20px var(--serif);margin-bottom:6px}
+.goalbox{margin-top:14px;background:var(--tinta);color:var(--crema);border-radius:14px;padding:18px 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center}
+.goalbox b{font:500 22px var(--serif);color:var(--arcillac)}
+.goalbox p{margin:0;color:#dfe3ea;font-size:15.5px}
+
+/* PRECIOS */
+.prices{min-width:640px}
+.prices td.n{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.prices td.up{color:var(--arcillat)}
+
+/* NÚMEROS */
+.seg{display:inline-flex;border:1.5px solid var(--tinta);border-radius:999px;overflow:hidden;margin:6px 0 18px}
+.seg button{font:600 14px var(--sans);background:transparent;color:var(--tinta);border:0;padding:8px 16px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--tinta);color:var(--crema)}
+.chartbox{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:18px 16px 10px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--tinta2);margin-bottom:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+#chart{width:100%;height:auto}
+#chart text{font-family:var(--sans);fill:var(--tinta2);font-size:12px}
+#chart .val{fill:var(--tinta);font-weight:700;font-size:11.5px}
+.sums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.sum{border:1px solid var(--linea);border-radius:14px;padding:16px 18px;background:var(--papel)}
+.sum h3{font-size:19px}
+.sum .row{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed var(--linea);font-size:15.5px}
+.sum .row:last-child{border:0;font-weight:700}
+.sum .row b{font-variant-numeric:tabular-nums}
+.sum .x{color:var(--verde)}
+.breakdown{margin-top:16px}
+.calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;margin-top:24px;background:var(--tinta);color:var(--crema);border-radius:16px;padding:clamp(18px,3vw,30px)}
+.calc h3{color:var(--crema)}
+.calc .note{color:#c9cfd8}
+.field{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:10px;align-items:center;margin-bottom:10px;font-size:15px}
+.field input{width:100%;font:600 16px var(--sans);background:#1f3550;color:#fff;border:1px solid #3a5270;border-radius:8px;padding:7px 9px;text-align:right}
+.out{background:#0e1b2b;border-radius:12px;padding:18px 20px;display:grid;gap:12px;align-content:start}
+.out .big{font:500 46px/1 var(--serif);color:var(--arcillac)}
+.out .line{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #2a3d55;padding-bottom:8px;font-size:15.5px}
+.out .line:last-child{border:0}
+.out .line b{font-variant-numeric:tabular-nums}
+.honest{margin-top:20px;border-left:3px solid var(--arcilla);padding:6px 0 6px 16px;font-size:16px;color:var(--tinta2);max-width:72ch}
+
+/* INCLUYE */
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:20px;font-size:15.5px}
+.card.pick{border:2px solid var(--arcilla)}
+.card .k{font:600 12.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--arcillat);display:block;margin-bottom:8px}
+.clean{list-style:none;padding:0}
+.clean li{padding-left:24px;position:relative}
+.clean li::before{content:"";position:absolute;left:0;top:.66em;width:12px;height:2px;background:var(--arcilla)}
+.clean li::after{content:"";position:absolute;left:12px;top:calc(.66em - 2px);width:6px;height:6px;border-radius:50%;background:var(--arcilla)}
+.no li::before{content:"✕";background:none;width:auto;height:auto;top:0;color:var(--tinta2);font-weight:700}.no li::after{display:none}
+
+/* CONDICIONES */
+.cond{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:start}
+.pricebox{background:var(--tinta);color:var(--crema);border-radius:16px;padding:26px}
+.pricebox .p{font:500 clamp(48px,7vw,72px)/1 var(--serif);color:var(--crema)}
+.pricebox .p small{font-size:22px;color:#c9cfd8}
+.pricebox p{color:#dfe3ea;margin-top:10px}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;margin-bottom:14px}
+.steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--arcilla);color:#fff;font:500 18px/32px var(--serif);text-align:center}
+footer{border-top:1px solid var(--linea);padding-block:28px 60px;color:var(--tinta2);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.wm{font:500 22px var(--serif);color:var(--tinta);display:flex;align-items:center;gap:8px}
+.wm small{display:block;font:600 10px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--tinta2)}
+
+@media (max-width:860px){
+  .keys,.three,.months,.sums,.calc,.cond{grid-template-columns:1fr}
+  .week{grid-template-columns:1fr;gap:8px}
+  .week .w small{display:inline;margin-left:8px}
+  .fstep{grid-template-columns:1fr;gap:4px}
+  .goalbox{grid-template-columns:1fr;gap:6px}
+}
+@media print{section{break-inside:avoid-page}.calc,.seg{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="estrella" viewBox="0 0 100 100"><path d="M50 2 51.38 46.67 64.26 35.74 53.33 48.62 98 50 53.33 51.38 64.26 64.26 51.38 53.33 50 98 48.62 53.33 35.74 64.26 46.67 51.38 2 50 46.67 48.62 35.74 35.74 48.62 46.67Z" fill="#C5663E"/></symbol></defs></svg>
+
+<div class="wrap">
+
+<!-- HERO -->
+<header class="hero">
+  <span class="eyebrow">Propuesta de trabajo · Paula Carreras · diciembre 2026</span>
+  <h1>En seis meses, Instagram te trae <span class="a">consultantes</span>.</h1>
+  <div class="hilo" aria-hidden="true"><i></i><b></b></div>
+  <p class="lead">Hoy tenés voz y tenés tema, pero la cuenta no dice qué ofrecés y se apaga cada pocos meses. Te propongo un año de trabajo en cinco etapas: en enero armamos la base, desde febrero publicamos sin cortes y en junio tu agenda se llena desde Instagram. Al año, el objetivo es lista de espera y un programa grupal.</p>
+  <div class="keys">
+    <div class="key dark"><b>USD 500</b><span>por mes, todo incluido. El primer mes incluye armar la base.</span></div>
+    <div class="key"><b>2 procesos</b><span>por mes alcanzan para pagar la inversión.</span></div>
+    <div class="key"><b>1,5 horas</b><span>por semana de tu parte. Todo lo demás lo hago yo.</span></div>
+  </div>
+</header>
+
+<!-- OBJETIVOS -->
+<section>
+  <span class="eyebrow">Objetivos</span>
+  <h2>Dónde estás hoy y adónde <span class="a">llegamos</span></h2>
+  <p class="lead" style="font-size:17px">Hoy Instagram no te trae consultas porque no hay nada que reservar. Estos son los objetivos que nos ponemos y que revisamos cada mes.</p>
+  <div class="tablewrap">
+    <table class="goals">
+      <thead><tr><th></th><th>Hoy</th><th>A los 6 meses · junio 2027</th><th>Al año · diciembre 2027</th></tr></thead>
+      <tbody>
+        <tr><td>Publicación</td><td class="hoy">3 meses sin publicar; 6 cortes en 3 años</td><td class="m6">24 semanas seguidas, sin cortes</td><td>48 semanas seguidas</td></tr>
+        <tr><td>Oferta</td><td class="hoy">No hay nada visible</td><td class="m6">Test, Mapa, proceso 1 a 1 y taller, con precio y reserva</td><td>Más un programa grupal online</td></tr>
+        <tr><td>Vistas por reel (mediana)</td><td class="hoy">~400</td><td class="m6">~1.500</td><td>~3.000</td></tr>
+        <tr><td>Seguidores</td><td class="hoy">462</td><td class="m6">1.500 a 2.000</td><td>4.000 a 5.000</td></tr>
+        <tr><td>Tests completados</td><td class="hoy">0</td><td class="m6">~80 por mes</td><td>~150 por mes</td></tr>
+        <tr><td>Consultas por WhatsApp</td><td class="hoy">Sin medir</td><td class="m6">~16 por mes</td><td>~30 por mes</td></tr>
+        <tr><td>Consultantes nuevos</td><td class="hoy">Sin medir</td><td class="m6">6 Mapas y 3 procesos por mes</td><td>8 Mapas, 4 procesos y una cohorte grupal cada 2 meses</td></tr>
+        <tr><td>Testimonios</td><td class="hoy">0</td><td class="m6">5 o más</td><td>15 o más, con casos contados</td></tr>
+        <tr><td>Facturación desde Instagram</td><td class="hoy">Sin medir</td><td class="m6">~USD 1.500 por mes</td><td>~USD 3.000 por mes</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note" style="margin-top:10px">Los valores de 6 meses y 1 año son el escenario esperado. Más abajo están también el conservador y el ambicioso.</p>
+
+  <h3 style="margin-top:34px">Cómo se llega a 3 procesos por mes</h3>
+  <p class="note">El camino de un mes típico en junio de 2027, en el escenario esperado.</p>
+  <div class="funnel">
+    <div class="fstep"><div class="fbar" style="width:100%">12.000 vistas</div><p><b>8 reels</b> por mes con una mediana de 1.500 vistas.</p></div>
+    <div class="fstep"><div class="fbar" style="width:72%">500 visitas al perfil</div><p>Llegan desde los reels y ven una bio que dice qué ofrecés.</p></div>
+    <div class="fstep"><div class="fbar" style="width:48%">80 tests</div><p>«¿A qué le sos leal?», desde el link y la palabra LEAL.</p></div>
+    <div class="fstep"><div class="fbar" style="width:32%">16 consultas</div><p>Escriben por WhatsApp después del resultado del test.</p></div>
+    <div class="fstep"><div class="fbar" style="width:22%">6 Mapas</div><p>Reservan la sesión de entrada.</p></div>
+    <div class="fstep"><div class="fbar last" style="width:15%">3 procesos</div><p>La mitad de quienes hacen el Mapa siguen con el proceso.</p></div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section>
+  <span class="eyebrow">Plan de trabajo</span>
+  <h2>Semana a <span class="a">semana</span></h2>
+  <p class="lead" style="font-size:17px">Si arrancamos el lunes 4 de enero. Enero es para armar la base: cuando la gente vuelve en febrero con ganas de cambiar, ya estás publicando con tres semanas de material grabado por adelantado.</p>
+
+  <div class="stage">
+    <div class="stage-h"><h3>Etapa 1 · La base</h3><span>Semanas 1 a 3 · enero</span></div>
+    <p>Todavía no publicamos. Armamos todo lo que hace falta para que cada reel tenga adónde llevar.</p>
+    <div class="week">
+      <div class="w">S1<small>4 de enero</small></div>
+      <div><h4>Lo que hago yo</h4><ul><li>Reunión de arranque: objetivos, consultante ideal, nombre y si MagicaMente sigue</li><li>Leo tus estadísticas</li><li>Cambio nombre, bio y categoría y archivo las destacadas viejas</li><li>WhatsApp con mensaje precargado</li></ul></div>
+      <div><h4>Lo que hacés vos</h4><ul><li>90 minutos de reunión</li><li>Me mandás capturas de tus estadísticas</li><li>Elegís 3 consultantes a quienes pedirles un testimonio</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Tu perfil ya dice qué hacés y para quién.</div>
+    </div>
+    <div class="week">
+      <div class="w">S2<small>11 de enero</small></div>
+      <div><h4>Lo que hago yo</h4><ul><li>Manual de marca definitivo y plantillas: portada de reel, carrusel, historias y destacadas</li><li>Escalera de producto con nombre, formato y precio de cada servicio</li><li>Guiones de los primeros 6 reels</li></ul></div>
+      <div><h4>Lo que hacés vos</h4><ul><li>Armás tu rincón de grabación (te paso una guía de luz)</li><li>Aprobás precios y nombres</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Sabés qué vendés, a quién y cuánto sale.</div>
+    </div>
+    <div class="week">
+      <div class="w">S3<small>18 de enero</small></div>
+      <div><h4>Lo que hago yo</h4><ul><li>Test «¿A qué le sos leal?» online</li><li>Página «Empezá acá» para el link</li><li>Cinco destacadas nuevas</li><li>Calendario de febrero</li></ul></div>
+      <div><h4>Lo que hacés vos</h4><ul><li>Primera grabación (45 min): reel de presentación y 2 de la serie «Si sos…»</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Todo listo para publicar, con material adelantado.</div>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="stage-h"><h3>Etapa 2 · Arranque</h3><span>Semanas 4 a 8 · fin de enero y febrero</span></div>
+    <p>Desde acá, cada semana: 2 reels, 1 carrusel y 2 secuencias de historias. Vos grabás una vez por semana.</p>
+    <div class="week">
+      <div class="w">S4<small>25 de enero</small></div>
+      <div><h4>Publicamos</h4><ul><li>Reel de presentación: «Cerré la marca que me dio todo», fijado primero</li><li>Carrusel «Las 4 lealtades más comunes», que lleva al test</li><li>Encuesta en historias</li></ul></div>
+      <div><h4>Además</h4><ul><li>Reporte del mes 1</li></ul></div>
+      <div class="res"><h4>Resultado</h4>La cuenta vuelve, con una idea clara.</div>
+    </div>
+    <div class="week">
+      <div class="w">S5<small>1 de febrero</small></div>
+      <div><h4>Publicamos</h4><ul><li>Serie «Si sos…», episodios 1 y 2, con el hilo en cámara</li><li>Primera palabra clave: «Comentá LEAL»</li></ul></div>
+      <div><h4>Además</h4><ul><li>Te paso respuestas modelo para los mensajes</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Primeros tests y primeras conversaciones.</div>
+    </div>
+    <div class="week">
+      <div class="w">S6<small>8 de febrero</small></div>
+      <div><h4>Publicamos</h4><ul><li>Primera secuencia de historias con invitación directa: «Estoy buscando 5 personas para una sesión Mapa de lealtades»</li><li>Primer reel «En sesión», con un caso anónimo</li></ul></div>
+      <div><h4>Además</h4><ul><li>Pedís los 3 testimonios</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Primeros Mapas reservados.</div>
+    </div>
+    <div class="week">
+      <div class="w">S7<small>15 de febrero</small></div>
+      <div><h4>Publicamos</h4><ul><li>Primer carrusel de frases con imagen</li><li>Serie «Si sos…», episodios 3 y 4</li></ul></div>
+      <div><h4>Además</h4><ul><li>Los testimonios pasan a la destacada</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Algo para guardar y compartir, y prueba visible.</div>
+    </div>
+    <div class="week">
+      <div class="w">S8<small>22 de febrero</small></div>
+      <div><h4>Publicamos</h4><ul><li>Anuncio del taller de marzo en Rosario</li><li>Reel de tu historia: «La lealtad que tuve que soltar»</li></ul></div>
+      <div><h4>Además</h4><ul><li>Reporte del mes 2: qué ganchos rindieron y calendario de marzo</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Sabemos qué funciona con tu público.</div>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="stage-h"><h3>Etapa 3 · Ajuste</h3><span>Semanas 9 a 12 · marzo</span></div>
+    <p>Hacemos más de lo que funcionó y menos de lo que no.</p>
+    <div class="week">
+      <div class="w">S9<small>1 de marzo</small></div>
+      <div><h4>Publicamos</h4><ul><li>Los dos formatos con mejores números, duplicados</li></ul></div>
+      <div><h4>Además</h4><ul><li>Taller de marzo, «Dinero y familia»: lo grabamos para contenido</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Primer taller con el tema nuevo.</div>
+    </div>
+    <div class="week">
+      <div class="w">S10<small>8 de marzo</small></div>
+      <div><h4>Publicamos</h4><ul><li>Reels con fragmentos del taller</li></ul></div>
+      <div><h4>Además</h4><ul><li>Primera colaboración o vivo con otra cuenta, para llegar a su público</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Seguidores nuevos que no te conocían.</div>
+    </div>
+    <div class="week">
+      <div class="w">S11<small>15 de marzo</small></div>
+      <div><h4>Publicamos</h4><ul><li>Segunda secuencia con invitación directa, ahora con un testimonio real</li></ul></div>
+      <div><h4>Además</h4><ul><li>Ejercicio guiado de 10 minutos, fijado con «Comentá LEAL»</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Más Mapas, ahora con prueba.</div>
+    </div>
+    <div class="week">
+      <div class="w">S12<small>22 de marzo</small></div>
+      <div><h4>Revisamos</h4><ul><li>Números de los tres meses contra los objetivos</li></ul></div>
+      <div><h4>Decidimos</h4><ul><li>Seguir, ajustar o terminar</li></ul></div>
+      <div class="res"><h4>Resultado</h4>Una decisión con datos, no con sensaciones.</div>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="stage-h"><h3>Etapa 4 · Crecer</h3><span>Meses 4 a 6 · abril a junio</span></div>
+    <div class="months">
+      <div class="mcard"><b class="m">Abril</b><ul><li>Taller mensual con fecha fija</li><li>El proceso 1 a 1 con nombre propio</li><li>Dos colaboraciones por mes</li></ul></div>
+      <div class="mcard"><b class="m">Mayo</b><ul><li>Con 5 testimonios, subimos el precio del proceso</li><li>Serie «En sesión» cada semana</li></ul></div>
+      <div class="mcard"><b class="m">Junio</b><ul><li>Lista de espera para el proceso</li><li>Encuesta a tu comunidad para el programa grupal</li><li>Revisión de los 6 meses</li></ul></div>
+    </div>
+    <div class="goalbox"><b>Objetivo a 6 meses</b><p>24 semanas sin cortes, mediana de 1.500 vistas, 6 Mapas y 3 procesos nuevos por mes, un taller mensual y unos USD 1.500 por mes que llegan desde Instagram.</p></div>
+  </div>
+
+  <div class="stage">
+    <div class="stage-h"><h3>Etapa 5 · Escalar</h3><span>Meses 7 a 12 · julio a diciembre</span></div>
+    <div class="months">
+      <div class="mcard"><b class="m">Julio y agosto</b><ul><li>Primera cohorte del programa grupal online: 4 semanas, para quienes están en lista de espera</li></ul></div>
+      <div class="mcard"><b class="m">Septiembre y octubre</b><ul><li>Segunda cohorte</li><li>Casos completos contados (con permiso)</li><li>Segundo ajuste de precios</li></ul></div>
+      <div class="mcard"><b class="m">Noviembre y diciembre</b><ul><li>Balance del año</li><li>Plan 2028: web propia y programa estable</li></ul></div>
+    </div>
+    <div class="goalbox"><b>Objetivo al año</b><p>48 semanas sin cortes, 4.000 a 5.000 seguidores, lista de espera para el proceso, un programa grupal cada dos meses y unos USD 3.000 por mes.</p></div>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section>
+  <span class="eyebrow">Tu escalera de precios</span>
+  <h2>Cobrar más, <span class="a">con prueba</span></h2>
+  <p class="lead" style="font-size:17px">Arrancás con precios accesibles para juntar casos y testimonios. Cada vez que hay prueba nueva, el precio sube. Los valores son de referencia en dólares para compararlos con la inversión; vos cobrás en pesos y los definimos juntos en la semana 2.</p>
+  <div class="tablewrap">
+    <table class="prices">
+      <thead><tr><th>Servicio</th><th>Qué es</th><th>Al arrancar</th><th>A los 6 meses</th><th>Al año</th></tr></thead>
+      <tbody>
+        <tr><td>Test «¿A qué le sos leal?»</td><td>8 a 10 preguntas, 4 resultados</td><td class="n">Gratis</td><td class="n">Gratis</td><td class="n">Gratis</td></tr>
+        <tr><td>Sesión Mapa de lealtades</td><td>Una sesión de 75 min. Salís con tu lealtad nombrada y un primer paso</td><td class="n">USD 35</td><td class="n up">USD 45</td><td class="n up">USD 50</td></tr>
+        <tr><td>Proceso 1 a 1</td><td>6 semanas: sesiones, ejercicios y WhatsApp</td><td class="n">USD 240</td><td class="n up">USD 320</td><td class="n up">USD 380</td></tr>
+        <tr><td>Taller en Rosario</td><td>Mensual, un tema por mes</td><td class="n">USD 18</td><td class="n up">USD 25</td><td class="n up">USD 25</td></tr>
+        <tr><td>Programa grupal online</td><td>4 semanas, cohorte de 8 a 14 personas</td><td class="n">—</td><td class="n">—</td><td class="n up">USD 150</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- NÚMEROS -->
+<section>
+  <span class="eyebrow">Los números</span>
+  <h2>Por qué la inversión <span class="a">tiene sentido</span></h2>
+  <p class="lead" style="font-size:17px">Los primeros meses la inversión es mayor que lo que entra: estamos construyendo. En el escenario esperado, desde marzo lo que llega desde Instagram ya la supera; en el conservador, desde abril. Elegí un escenario.</p>
+  <div class="seg" role="group" aria-label="Escenario">
+    <button type="button" data-s="c" aria-pressed="false">Conservador</button>
+    <button type="button" data-s="e" aria-pressed="true">Esperado</button>
+    <button type="button" data-s="a" aria-pressed="false">Ambicioso</button>
+  </div>
+  <div class="chartbox">
+    <div class="legend"><span><i style="background:var(--tinta)"></i>Lo que facturás por mes desde Instagram</span><span><i style="background:var(--arcilla);height:3px;vertical-align:3px"></i>Inversión: USD 500</span></div>
+    <svg id="chart" viewBox="0 0 960 340" role="img" aria-label="Facturación mensual estimada contra la inversión de 500 dólares"></svg>
+  </div>
+  <div class="sums">
+    <div class="sum"><h3>Primeros 6 meses</h3><div class="row"><span>Invertís</span><b>USD 3.000</b></div><div class="row"><span>Facturás desde Instagram</span><b id="f6"></b></div><div class="row"><span>Por cada dólar invertido</span><b class="x" id="r6"></b></div></div>
+    <div class="sum"><h3>Primer año</h3><div class="row"><span>Invertís</span><b>USD 6.000</b></div><div class="row"><span>Facturás desde Instagram</span><b id="f12"></b></div><div class="row"><span>Por cada dólar invertido</span><b class="x" id="r12"></b></div></div>
+  </div>
+  <div class="tablewrap breakdown">
+    <table>
+      <thead><tr><th>De dónde sale</th><th>Mes 6</th><th>Mes 12</th></tr></thead>
+      <tbody id="bd"></tbody>
+    </table>
+  </div>
+
+  <div class="calc">
+    <div>
+      <h3>Hacé tu propia cuenta</h3>
+      <p class="note">Cambiá los números y mirá cuánto queda después de pagar el servicio.</p>
+      <div class="field"><label for="cM">Sesiones Mapa por mes</label><input id="cM" type="number" min="0" value="6"></div>
+      <div class="field"><label for="pM">Precio del Mapa (USD)</label><input id="pM" type="number" min="0" value="45"></div>
+      <div class="field"><label for="cP">Procesos nuevos por mes</label><input id="cP" type="number" min="0" value="3"></div>
+      <div class="field"><label for="pP">Precio del proceso (USD)</label><input id="pP" type="number" min="0" value="320"></div>
+      <div class="field"><label for="cT">Personas en el taller</label><input id="cT" type="number" min="0" value="12"></div>
+      <div class="field"><label for="pT">Precio del taller (USD)</label><input id="pT" type="number" min="0" value="25"></div>
+    </div>
+    <div class="out" aria-live="polite">
+      <span class="note">Facturás por mes</span>
+      <div class="big" id="oT"></div>
+      <div class="line"><span>Menos la inversión</span><b>− USD 500</b></div>
+      <div class="line"><span>Te queda</span><b id="oN"></b></div>
+      <div class="line"><span>Procesos que pagan el servicio</span><b id="oB"></b></div>
+    </div>
+  </div>
+
+  <p class="honest">Son estimaciones, no promesas. Dependen de que publiquemos sin cortes, de que respondas los mensajes en el día y de los precios que elijas. Por eso medimos todo cada mes y revisamos en el mes 3: si los números no acompañan, lo hablamos con datos.</p>
+</section>
+
+<!-- INCLUYE -->
+<section>
+  <span class="eyebrow">El servicio</span>
+  <h2>Qué <span class="a">incluye</span></h2>
+  <div class="three">
+    <div class="card pick">
+      <span class="k">Lo que hago yo, cada mes</span>
+      <ul class="clean">
+        <li>8 reels: idea, guion, edición, subtítulos y portada</li>
+        <li>4 carruseles: guion y diseño</li>
+        <li>8 secuencias de historias con plantillas</li>
+        <li>Textos de cada publicación</li>
+        <li>Estrategia y calendario mensual</li>
+        <li>Reporte mensual con números y ajustes</li>
+        <li>El primer mes, además, la base: manual de marca, perfil, escalera de producto, test y página «Empezá acá»</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="k">Lo que hacés vos · 1,5 h por semana</span>
+      <ul class="clean">
+        <li>Grabás 2 o 3 guiones con teleprompter, una vez por semana (45 min)</li>
+        <li>Un audio de 5 minutos: qué apareció en sesiones, sin nombres</li>
+        <li>Subís historias desde las plantillas (5 a 10 min por día)</li>
+        <li>Aprobás el calendario una vez por mes (15 min)</li>
+        <li>Respondés los mensajes de consultantes</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="k">Lo que no incluye</span>
+      <ul class="clean no">
+        <li>Publicar desde tu cuenta</li>
+        <li>Responder mensajes y comentarios</li>
+        <li>Atender consultas o agendar sesiones</li>
+        <li>Grabar por vos</li>
+        <li>Publicidad paga (se presupuesta aparte si la querés)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONDICIONES -->
+<section>
+  <span class="eyebrow">Condiciones</span>
+  <h2>Inversión y <span class="a">cómo arrancamos</span></h2>
+  <div class="cond">
+    <div class="pricebox">
+      <div class="p">USD 500<small> / mes</small></div>
+      <p>Pago por adelantado al inicio de cada mes. El primer mes incluye la base, sin costo aparte.</p>
+      <p>Compromiso mínimo de 3 meses. En la semana 12 revisamos los números y decidimos seguir, ajustar o terminar. Después, mes a mes, con 30 días de aviso.</p>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><div><b>Confirmás la propuesta</b> por WhatsApp antes del 28 de diciembre.</div></li>
+        <li><div><b>Pagás el primer mes</b> y reservamos la reunión de arranque.</div></li>
+        <li><div><b>Lunes 4 de enero:</b> reunión de 90 minutos y empieza la semana 1.</div></li>
+      </ol>
+      <p class="note">Si preferís arrancar en febrero, todo el plan se corre cuatro semanas.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Propuesta para Paula Carreras · @magicamente.lab · diciembre 2026. Válida hasta el 31/12/2026.</span>
+  <span class="wm"><svg class="star"><use href="#estrella"/></svg><span>Paula Carreras<small>Lealtades invisibles</small></span></span>
+</footer>
+</div>
+
+<script>
+const S={
+ c:{m:[100,250,400,550,750,1020,1150,1280,1420,1560,1700,1860],
+    b6:[["Mapas",4,45],["Procesos",2,320],["Taller",8,25]],
+    b12:[["Mapas",5,50],["Procesos",2,380],["Taller",10,25],["Grupal (cohorte cada 2 meses)",8,150]]},
+ e:{m:[200,450,700,950,1250,1530,1750,2000,2250,2500,2750,3045],
+    b6:[["Mapas",6,45],["Procesos",3,320],["Taller",12,25]],
+    b12:[["Mapas",8,50],["Procesos",4,380],["Taller",15,25],["Grupal (cohorte cada 2 meses)",10,150]]},
+ a:{m:[300,650,1000,1350,1700,2015,2300,2600,2950,3300,3650,3950],
+    b6:[["Mapas",8,45],["Procesos",4,320],["Taller",15,25]],
+    b12:[["Mapas",10,50],["Procesos",5,380],["Taller",20,25],["Grupal (cohorte cada 2 meses)",14,150]]}
+};
+const usd=n=>'USD '+Math.round(n).toLocaleString('es-AR');
+const meses=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+function draw(k){
+ const d=S[k],W=960,H=340,L=46,R=10,T=24,B=36,max=4200,cw=(W-L-R)/12,y=v=>T+(H-T-B)*(1-v/max);
+ let s='';
+ [0,1000,2000,3000,4000].forEach(v=>{s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#E3CDB8"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v?v/1000+' mil':'0'}</text>`});
+ d.m.forEach((v,i)=>{const x=L+i*cw+cw*.18,w=cw*.64,top=y(v);
+  s+=`<rect x="${x}" y="${top}" width="${w}" height="${y(0)-top}" rx="4" fill="${v<500?'#4A586A':'#14263A'}"><title>${meses[i]} 2027: ${usd(v)}</title></rect>`;
+  s+=`<text class="val" x="${x+w/2}" y="${top-6}" text-anchor="middle">${v>=1000?(v/1000).toLocaleString('es-AR',{maximumFractionDigits:1})+' mil':v}</text>`;
+  s+=`<text x="${x+w/2}" y="${H-12}" text-anchor="middle">${meses[i]}</text>`});
+ s+=`<line x1="${L}" x2="${W-R}" y1="${y(500)}" y2="${y(500)}" stroke="#C5663E" stroke-width="3" stroke-dasharray="8 5"/>`;
+ document.getElementById('chart').innerHTML=s;
+ const s6=d.m.slice(0,6).reduce((a,b)=>a+b,0),s12=d.m.reduce((a,b)=>a+b,0);
+ f6.textContent=usd(s6);f12.textContent=usd(s12);
+ r6.textContent='USD '+(s6/3000).toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
+ r12.textContent='USD '+(s12/6000).toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
+ const rows=[...new Set([...d.b6,...d.b12].map(r=>r[0]))];
+ const cell=(arr,n)=>{const r=arr.find(x=>x[0]===n);if(!r)return '—';const tot=n.startsWith('Grupal')?r[1]*r[2]/2:r[1]*r[2];return `${r[1]} × ${usd(r[2])}${n.startsWith('Grupal')?' ÷ 2':''} = <b>${usd(tot)}</b>`};
+ const tot=arr=>arr.reduce((a,r)=>a+(r[0].startsWith('Grupal')?r[1]*r[2]/2:r[1]*r[2]),0);
+ bd.innerHTML=rows.map(n=>`<tr><td>${n}</td><td>${cell(d.b6,n)}</td><td>${cell(d.b12,n)}</td></tr>`).join('')+
+  `<tr><td>Total por mes</td><td><b>${usd(tot(d.b6))}</b></td><td><b>${usd(tot(d.b12))}</b></td></tr>`;
+}
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.s)}));
+draw('e');
+const ids=['cM','pM','cP','pP','cT','pT'];
+function calc(){const v=Object.fromEntries(ids.map(i=>[i,+document.getElementById(i).value||0]));
+ const t=v.cM*v.pM+v.cP*v.pP+v.cT*v.pT;oT.textContent=usd(t);oN.textContent=usd(t-500);
+ oB.textContent=v.pP?Math.ceil(500/v.pP):'—';}
+ids.forEach(i=>document.getElementById(i).addEventListener('input',calc));calc();
+</script>
+</body>
+</html>

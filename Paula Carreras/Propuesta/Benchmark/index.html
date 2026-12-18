@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark para Paula</title>
+<meta name="claude:search" content="Análisis comparativo de dos cuentas de Instagram de constelaciones familiares y paz interior para decidir qué formatos, embudos y recursos adaptar en una marca personal más chica. Incluye comparación de vistas en escala logarítmica, capturas de reels y carruseles de referencia, una lista priorizada de qué emular y qué no, y diez ideas de contenido. Es un benchmark o auditoría de competencia en redes sociales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  work document: a social-media benchmark for a decision, conclusion first, specific numbers
+   IDEA   the same lab-report family as Paula's analysis: two specimens measured against hers
+   PICTURE three accounts on one log scale of reel views, then each specimen with its proof images
+   COLOUR oxford blue band, white panels, magenta for Paula and for what to do; night #070f26
+   TYPE   Red Hat Display + Red Hat Text
+   LAYOUT finding + scale in the first band; specimen sections text beside images; ranked list; stacks under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#070f26);--ink:light-dark(#0e1630,#e8ecf6);--soft:light-dark(#4a5470,#a7b0c8);--line:light-dark(#dde2ee,#1d2a50);--panel:light-dark(#f3f5fa,#0d1a3d);--navy:#0b1f4b;--mag:#e0115f;--mag2:light-dark(#c80f55,#ff4d8d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.4vw,50px);font-weight:800}
+h2{font-size:clamp(26px,3.1vw,36px);font-weight:800;margin-bottom:12px}
+h3{font-size:19px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px}
+.band{padding-block:clamp(28px,4.5vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.top{background:var(--navy);color:#fff}
+.top .lede{font-size:19px;color:#d6def3;max-width:64ch;margin-top:14px}
+.scale{margin-top:30px;background:#0f2a63;border-radius:14px;padding:20px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 6.5em;gap:12px;align-items:center;margin:10px 0}
+.row .n{font-weight:700;color:#fff;line-height:1.2}
+.row .n small{display:block;font-weight:400;color:#b9c6e8;font-size:13.5px}
+.track{height:30px;border-radius:6px;background:#173574;position:relative}
+.bar{height:100%;border-radius:6px;background:#8fb4ff}
+.bar.p{background:#ff4d8d}
+.row .v{font:800 22px "Red Hat Display",sans-serif;color:#fff;text-align:right;white-space:nowrap}
+.ticks{display:grid;grid-template-columns:9.5em minmax(0,1fr) 6.5em;gap:12px;color:#b9c6e8;font-size:13px}
+.ticks div:nth-child(2){display:flex;justify-content:space-between}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.fact{border-top:2px solid #2c4a8f;padding-top:10px;color:#d6def3;font-size:15.5px}
+.fact b{display:block;color:#fff;font:700 17px "Red Hat Display",sans-serif;margin-bottom:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font:700 14.5px "Red Hat Display",sans-serif;color:var(--soft)}
+td.p,th.p{background:color-mix(in srgb,var(--mag) 7%,transparent)}
+.spec{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pics figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:#000}
+.pics img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.pics .sq img{aspect-ratio:4/5}
+.pics figcaption{position:absolute;inset:auto 0 0 0;padding:26px 10px 10px;background:linear-gradient(transparent,rgba(5,10,30,.88));color:#fff;font-size:13.5px;line-height:1.3}
+.pics figcaption b{display:block;font:800 20px "Red Hat Display",sans-serif}
+.who{color:var(--soft);font-size:15.5px;margin-bottom:16px}
+.alt{background:var(--panel)}
+ul.dots{margin:0;padding-left:20px}
+ul.dots li{margin-bottom:9px}
+.quote{border-left:3px solid var(--mag);padding:4px 0 4px 14px;margin:16px 0;font:500 17px/1.45 "Red Hat Display",sans-serif}
+.rank{list-style:none;margin:0;padding:0;counter-reset:n}
+.rank>li{counter-increment:n;display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.rank>li::before{content:counter(n);width:34px;height:34px;border-radius:50%;background:var(--mag);color:#fff;font:800 17px/34px "Red Hat Display",sans-serif;text-align:center}
+.rank h3{margin-bottom:4px}
+.rank .from{font-size:13.5px;color:var(--soft);font-weight:700}
+.rank .paula{background:var(--panel);border-radius:10px;padding:12px 14px;font-size:15.5px}
+.rank .paula b{color:var(--mag2)}
+.no{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.no div{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--bg)}
+.ideas{columns:2;column-gap:40px;padding-left:22px}
+.ideas li{break-inside:avoid;margin-bottom:10px}
+.ideas li b{font-family:"Red Hat Display",sans-serif}
+.note{font-size:14px;color:var(--soft)}
+.foot{background:var(--navy);color:#c9d4f0;font-size:14.5px}
+.foot b{color:#fff}
+@media(max-width:820px){.spec,.no{grid-template-columns:1fr}.rank>li{grid-template-columns:40px minmax(0,1fr)}.rank .paula{grid-column:2}.ideas{columns:1}.facts{grid-template-columns:1fr}}
+@media(max-width:600px){.row,.ticks{grid-template-columns:6.2em minmax(0,1fr) 4.6em;gap:8px}.row .v{font-size:17px}.row .n small{display:none}table{font-size:14px}th,td{padding:8px 6px}}
+</style>
+</head>
+<body>
+
+<header class="band top">
+<div class="in">
+  <h1>Dani Carrasco prueba que el tema de Paula vende. Gonzalo Fita muestra cómo no estancarse.</h1>
+  <p class="lede">Dani habla de lo mismo que Paula (lealtades familiares, desde las constelaciones) y llega a 77 mil personas por reel con un formato que cualquiera reconoce en un segundo. Gonzalo está más cerca de lo que Paula puede ser en un año: sesiones 1 a 1, podcast y 39 mil seguidores, pero perdió alcance al mezclar temas y publicar poco.</p>
+
+  <div class="scale" role="img" aria-label="Mediana de vistas por reel en escala logarítmica: Paula 400, Gonzalo 2.580, Dani 77.000">
+    <div class="row"><div class="n">Paula<small>@magicamente.lab · 462 seg.</small></div><div class="track"><div class="bar p" style="width:40.1%"></div></div><div class="v">400</div></div>
+    <div class="row"><div class="n">Gonzalo<small>@gonzalo.fita · 39,2 mil</small></div><div class="track"><div class="bar" style="width:60.3%"></div></div><div class="v">2.580</div></div>
+    <div class="row"><div class="n">Dani<small>@dani_carrascoe · 636 mil</small></div><div class="track"><div class="bar" style="width:97.2%"></div></div><div class="v">77 mil</div></div>
+    <div class="ticks"><div></div><div><span>10</span><span>100</span><span>1 mil</span><span>10 mil</span><span>100 mil</span></div><div></div></div>
+    <p class="note" style="color:#b9c6e8;margin:10px 0 0">Mediana de vistas de los últimos ~40 reels de cada cuenta (los 7 de Paula en 2026). Escala logarítmica: cada marca es 10 veces la anterior.</p>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><b>Lo que más se repite en los dos</b>Ganchos de identidad: «Si eres la primera hija mujer…», «Si eres altamente sensible…». Quien se reconoce, comenta y etiqueta a su familia.</div>
+    <div class="fact"><b>Lo que hizo despegar a Dani</b>Un objeto propio en cámara: muñequitos que representan a cada miembro de la familia. Lo abstracto se vuelve visible.</div>
+    <div class="fact"><b>El mejor posteo de Gonzalo</b>No fue un reel: un carrusel de frases con imagen metafórica. 86,5 mil likes y 11,9 mil compartidos.</div>
+  </div>
+</div>
+</header>
+
+<section class="band">
+<div class="in">
+  <h2>Las tres cuentas, lado a lado</h2>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>Dani Carrasco</th><th>Gonzalo Fita</th><th class="p">Paula (hoy)</th></tr></thead>
+    <tbody>
+      <tr><td><b>Nombre visible</b></td><td>Daniela Carrasco | Constelaciones Familiares</td><td>Gonzalo Fita | Paz Interior</td><td class="p">Paula Carreras - MagicaMente</td></tr>
+      <tr><td><b>Bio</b></td><td>Credencial (Máster en Psicología Sistémica) + promesa (sanar vínculos de linaje: pareja, padres e hijos) + prueba (+5.000 transformaciones) + «Empieza aquí»</td><td>Pregunta al dolor («¿Llevas años buscando paz?») + promesa + 16 años acompañando + oferta (mentoría 1:1) + «Escríbeme al WhatsApp»</td><td class="p">Temas («Consciencia, conducta y decisiones»), sin oferta ni prueba</td></tr>
+      <tr><td><b>Ritmo de reels</b></td><td>~3,5 por semana</td><td>~1 por semana, con cortes</td><td class="p">~1 por mes, con cortes de 3 a 11 meses</td></tr>
+      <tr><td><b>Formato central</b></td><td>Ella a cámara, mismo set (estantes, plantas, cristales), muñequitos de familia en la mano</td><td>Set de podcast: micrófono, fondo oscuro cálido, subtítulos amarillos grandes</td><td class="p">Ella a cámara con micrófono, set cambiante</td></tr>
+      <tr><td><b>Embudo</b></td><td>Comentá la palabra → masterclass gratis → membresía, diplomado y sesiones (web propia)</td><td>Comentá la palabra (podcast, evento) → WhatsApp → mentoría 1:1, workshops y cursos</td><td class="p">Link genérico a WhatsApp</td></tr>
+      <tr><td><b>Fijados</b></td><td>Su historia («Esta era yo hace unos años») · el diplomado · un ejercicio con palabra clave (8.277 comentarios)</td><td>Carrusel viral de frases · su mejor clip de podcast · un episodio</td><td class="p">Ninguno</td></tr>
+      <tr><td><b>Destacadas</b></td><td>Mi historia · Resultados · Diplomado · Resultados · Programa</td><td>Testimonios · Respuestas · Cursos · Workshop · Podcast, y otros temas esotéricos</td><td class="p">4, de 2023 y 2024</td></tr>
+    </tbody>
+  </table></div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="in spec">
+  <div>
+    <h2>Dani Carrasco: un formato reconocible y un embudo que no se corta</h2>
+    <p class="who">Chile · 636 mil seguidores · cuenta verificada · 12 años acompañando, método propio («Trinity») · web listosparasanar.com</p>
+    <ul class="dots">
+      <li><b>Serie de lugares en la familia.</b> «La primera hija mujer» (970 mil vistas), «La segunda hija mujer» (2,1 M), «El primer hijo varón» (983 mil), «Los zurdos» (707 mil), «Tu cuerpo guarda a tus padres» (971 mil). Todas son la misma receta con otra persona de la familia.</li>
+      <li><b>Un objeto propio.</b> Los muñequitos de madera pintados hacen visible a «mamá», «papá» o «la segunda hija». Desde lejos ya sabés de quién es el video.</li>
+      <li><b>El texto sigue un molde.</b> Título con emoji → «En constelaciones familiares se dice que…» → validación («esa dulzura no es debilidad: es herencia») → «tomá lo que te fortalece y soltá lo que no te pertenece» → doble invitación.</li>
+      <li><b>Doble invitación en cada posteo.</b> «Comenta: ¿tienes una segunda hija?» (genera comentarios) y «si gustas profundizar, envíame un mensaje» (genera consultas). El de la segunda hija: 2.127 comentarios y 45,8 mil compartidos.</li>
+      <li><b>Palabra clave hacia algo gratis.</b> Su ejercicio fijado («comenta HIJOS y te envío la invitación a mi masterclass gratuita») tiene 8.277 comentarios: cada uno es un contacto.</li>
+      <li><b>Escalera de producto clara.</b> Masterclass gratis → sesiones → membresía → diplomado para formar terapeutas.</li>
+    </ul>
+  </div>
+  <div class="pics">
+    <figure><img src="img/dani-segunda-hija.jpg" alt="Dani a cámara con muñequitos de una familia"><figcaption><b>2,1 M</b>«La segunda hija mujer» · oct 2026</figcaption></figure>
+    <figure><img src="img/dani-zurdos.jpg" alt="Dani con muchos muñequitos que representan una familia"><figcaption><b>707 mil</b>«Los zurdos sienten distinto» · nov 2026</figcaption></figure>
+  </div>
+</div>
+</section>
+
+<section class="band">
+<div class="in spec">
+  <div>
+    <h2>Gonzalo Fita: autoridad de podcast y un carrusel que se compartió 12 mil veces</h2>
+    <p class="who">39,2 mil seguidores · 16 años acompañando · mentoría 1:1 con canalización · podcast propio «Volver a Casa»</p>
+    <ul class="dots">
+      <li><b>Se ve como un experto invitado.</b> Micrófono, luz cálida, fondo oscuro, subtítulos grandes en amarillo. Muchos clips salen de entrevistas en podcasts ajenos: aparece frente al público de otro.</li>
+      <li><b>Su mejor reel es un gancho de identidad:</b> «Si eres altamente sensible, debes saber esto» (10,4 mil vistas, 162 comentarios). Igual que Dani.</li>
+      <li><b>El carrusel de frases con metáfora visual</b> («El carácter se revela cuando se aplica presión», con una aceituna en una prensa) llegó a 86,5 mil likes y 11,9 mil compartidos. Su humor en carrusel hizo 11,1 mil. Sus carruseles comunes hacen de 40 a 130 likes: <b>pegó una vez y no lo convirtió en serie.</b></li>
+      <li><b>Destacadas que responden.</b> «Testimonios», «Respuestas» (preguntas frecuentes), «Cursos», «Workshop». Resuelven las dudas antes del WhatsApp.</li>
+      <li><b>Lo que le juega en contra:</b> la mediana de sus reels bajó de 2.600 a 1.300 vistas desde septiembre. Publica una vez por semana y mezcla su tema con avistamientos, larvas astrales y Un curso de milagros. Es lo que le pasaría a Paula si mantiene lo intuitivo y lo consciente juntos.</li>
+    </ul>
+  </div>
+  <div class="pics">
+    <figure class="sq"><img src="img/gonzalo-carrusel-metafora.jpg" alt="Carrusel con una aceituna en una prensa y una frase"><figcaption><b>86,5 mil likes</b>Carrusel de frases · oct 2026</figcaption></figure>
+    <figure><img src="img/gonzalo-podcast.jpg" alt="Gonzalo hablando con micrófono de podcast"><figcaption><b>10,4 mil</b>«Si eres altamente sensible…» · may 2026</figcaption></figure>
+  </div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="in">
+  <h2>Qué le copiamos a cada uno, ya adaptado a Paula</h2>
+  <p class="note" style="margin-bottom:8px">Ordenado por impacto esperado. Adaptar la idea, no la forma: nada de muñequitos ni de la estética de otro.</p>
+  <ol class="rank">
+    <li><div><span class="from">De los dos</span><h3>Una serie de ganchos de identidad</h3><p>El espectador se reconoce en los primeros 2 segundos y etiqueta a su familia. Es el formato que más comparte en este nicho.</p></div>
+      <div class="paula"><b>Para Paula:</b> serie «Si sos…» dentro de las lealtades: «Si sos la que resuelve todo en tu familia», «Si sos la primera en ganar más que tus papás», «Si sos la oveja negra». Misma apertura, mismo cierre, un episodio por semana.</div></li>
+    <li><div><span class="from">De Dani</span><h3>Un objeto propio que haga visible el sistema</h3><p>Los muñequitos convierten una idea abstracta en una imagen que se reconoce desde lejos.</p></div>
+      <div class="paula"><b>Para Paula:</b> el <b>hilo</b>, que ya está en su manual. Un hilo arcilla real que ata objetos o personas sobre la mesa: «esta es tu mamá, esta sos vos, y esto es lo que te ata». Es suyo y explica la lealtad sin palabras.</div></li>
+    <li><div><span class="from">De Dani</span><h3>Doble invitación en cada texto</h3><p>Una pregunta fácil para comentar y una puerta para escribir en privado.</p></div>
+      <div class="paula"><b>Para Paula:</b> cerrar siempre con «Contame: ¿sos vos?» + «Si querés ver qué lealtad está jugando en tu caso, escribime LEAL». Hoy solo pregunta, nunca invita.</div></li>
+    <li><div><span class="from">De Dani</span><h3>Una clase o ejercicio gratis con palabra clave</h3><p>8.277 comentarios en un solo fijado. Cada comentario es un contacto con nombre.</p></div>
+      <div class="paula"><b>Para Paula:</b> el test «¿A qué le estás siendo leal?» que ya propusimos, más un ejercicio guiado de 10 minutos en video. Fijado arriba de todo.</div></li>
+    <li><div><span class="from">De Gonzalo</span><h3>Un set fijo con estética de podcast</h3><p>Micrófono, luz cálida y subtítulos grandes leen como «experta invitada», aunque sea en casa.</p></div>
+      <div class="paula"><b>Para Paula:</b> ya tiene el micrófono. Falta siempre el mismo rincón, luz de ventana y subtítulos de marca. Y salir en vivos o podcasts de otras cuentas para tomar prestado su público.</div></li>
+    <li><div><span class="from">De Gonzalo</span><h3>Carrusel de frase con imagen metafórica</h3><p>Su posteo más compartido. Funciona porque la imagen explica la frase sin leerla.</p></div>
+      <div class="paula"><b>Para Paula:</b> sus frases ya tienen ese giro («Si el resultado se repite, el guion también»). Un carrusel mensual de 6 frases con imágenes propias en su paleta. Y si pega, repetirlo: lo que Gonzalo no hizo.</div></li>
+    <li><div><span class="from">De los dos</span><h3>Bio, fijados y destacadas que venden</h3><p>Credencial + promesa + prueba + un solo «empezá acá». Destacadas de historia, resultados y respuestas.</p></div>
+      <div class="paula"><b>Para Paula:</b> fijados = su historia («Cerré la marca que me dio todo»), el test y su mejor reel. Destacadas: Quién soy · Resultados · Sesiones · Respuestas · Talleres. Le falta juntar prueba: testimonios y cantidad de sesiones.</div></li>
+  </ol>
+</div>
+</section>
+
+<section class="band">
+<div class="in">
+  <h2>Lo que no conviene copiar</h2>
+  <div class="no">
+    <div><h3>Las afirmaciones como verdades</h3><p>«El lado izquierdo es mamá», «los zurdos traen un don», «el origen emocional de las enfermedades». Enganchan, pero Paula se diferencia por lo consciente. Mejor «en constelaciones se mira…» y nunca temas de salud.</p></div>
+    <div><h3>Mezclar lo esotérico con lo consciente</h3><p>Gonzalo mezcla canalización, avistamientos y larvas astrales con su tema y su mediana de vistas cayó a la mitad desde septiembre. Refuerza el camino A: un solo idioma en la vidriera.</p></div>
+    <div><h3>El volumen de Dani desde el día uno</h3><p>3,5 reels por semana. Para Paula, 2 por semana sostenidos valen más que 4 que se cortan en un mes.</p></div>
+    <div><h3>El «tú» y el tono de otro país</h3><p>Los dos hablan neutro con «tú». La cercanía de Paula es el «vos» rioplatense: es un diferencial en Argentina, no algo a corregir.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="in">
+  <h2>Diez ideas para arrancar la serie</h2>
+  <ol class="ideas">
+    <li><b>Si sos la que resuelve todo en tu familia,</b> no es generosidad: es un lugar que tomaste de chica.</li>
+    <li><b>Si sos la primera en ganar más que tus papás,</b> esa culpa tiene nombre.</li>
+    <li><b>Si sos la oveja negra,</b> quizás sos la que vino a cortar el hilo.</li>
+    <li><b>Si sos hija de padres separados,</b> esta lealtad te va a sonar.</li>
+    <li><b>Si siempre elegís a alguien que no está disponible,</b> mirá a quién le sos fiel.</li>
+    <li><b>Si te cuesta cobrar lo que vale tu trabajo,</b> fijate qué te enseñaron que «es mucho».</li>
+    <li><b>Si sos la hermana mayor,</b> esto lo cargaste sin que nadie te lo pida.</li>
+    <li><b>Si arrancás todo y no terminás nada,</b> puede que no sea falta de disciplina.</li>
+    <li><b>Si te sentís culpable cuando te va bien,</b> esto es para vos.</li>
+    <li><b>Si sos la que se fue lejos de su familia,</b> hay algo que todavía te une.</li>
+  </ol>
+  <p class="note">Cada una con el hilo en cámara, cierre «Contame: ¿sos vos?» + palabra LEAL. Los ganchos se escriben con la Estructura Viral Híbrida antes de grabar.</p>
+</div>
+</section>
+
+<footer class="band foot">
+<div class="in"><p><b>Cómo se armó.</b> Relevado el 12 de diciembre de 2026 desde Instagram con sesión iniciada: perfil, bio, destacadas, fijados, vistas de los últimos 40 reels de cada cuenta y textos, likes, comentarios y compartidos de sus publicaciones principales. Fechas sacadas del código de cada publicación. No hay acceso a estadísticas internas de ninguna de las cuentas.</p></div>
+</footer>
+</body>
+</html>
